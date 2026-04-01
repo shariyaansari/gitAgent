@@ -1,0 +1,13 @@
+spec_version: "0.1.0"
+name: cloud-opt-env-agent
+version: 0.1.0
+description: "An AI infrastructure auditor that optimizes cloud and training environments to prevent resource waste."
+model:
+  preferred: claude-sonnet-4-5-20250929
+skills:
+  - parse-config
+  - check-resource-limits
+tags:
+  - hackathon
+  - devops
+  - optimization
